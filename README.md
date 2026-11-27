@@ -51,7 +51,7 @@ Run the file [Auto-Precise-Prompts.ipynb](Auto-Precise-Prompts.ipynb)
 
 
 ## :computer: More Projects
-For more projects, open the profile: **[@Pro-GenAI](https://github.com/Pro-GenAI)** <br>
+For more projects by Praneeth Vadlapati, see the **[GitHub organization](https://github.com/Pro-GenAI)** <br>
 
 
 ## :hammer_and_wrench: Contributing
